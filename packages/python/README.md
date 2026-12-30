@@ -1,10 +1,6 @@
 # commertize-agent
 
-This is the Python client and CLI for the public Commertize agent surface. It covers the Work board, agent passport lookup and docs search (read over the HTTP Work board API; the MCP endpoint `https://api.commertize.com/mcp/public` is not served yet), plus passport key generation and request signing. It uses the standard library only.
-
-```sh
-pip install commertize-agent
-```
+This is the Python client and CLI for the public Commertize agent surface. It covers the Work board and agent passport lookup, plus passport key generation and request signing. It uses the standard library only.
 
 ```python
 from commertize_agent import CommertizeClient, generate_passport_key
